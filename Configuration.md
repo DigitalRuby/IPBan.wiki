@@ -42,3 +42,9 @@ Here are the possible sections that can be defined in the configuration:
     - `FirewallType` - IPBan Pro only, allows specifying alternative firewalls.
     - `ProcessToRunOnBan` - run an external process when a ban occurs. Separate the process and any arguments with a pipe (|). `###IPADDRESS###` will be replaced with the actual IP which was banned. The pipe is required. Example: `c:\system files\on_ip_banned.exe|###IPADDRESS### -q`
     - `UseDefaultBannedIPAddressHandler` - whether to use the default banned ip address handler for banned ip address sharing. Set to false to turn this off.
+    - `ExternalIPAddressUrl` - specify an external url to get the remote ip address of the machine, i.e. https://checkip.amazonaws.com/.
+    - `GetUrlUpdate` - a url to get when the service cycle runs, empty for none. Example: `http://192.168.1.2/ipban/update?ip=###IPADDRESS###&amp;remoteIp=###REMOTEIPADDRESS###&amp;name=###MACHINENAME###&amp;version=###VERSION###&amp;guid=###GUID###&amp;osname=###OSNAME###&amp;osversion=###OSVERSION###`
+    - `GetUrlStart` - a url to get when the service starts, empty for none. Example: `http://192.168.1.2/ipban/start?ip=###IPADDRESS###&amp;remoteIp=###REMOTEIPADDRESS###&amp;name=###MACHINENAME###&amp;version=###VERSION###&amp;guid=###GUID###&amp;osname=###OSNAME###&amp;osversion=###OSVERSION###`
+    - `GetUrlStop` - a url to get when the service stops, empty for none. Example: `http://192.168.1.2/ipban/stop?ip=###IPADDRESS###&amp;remoteIp=###REMOTEIPADDRESS###&amp;name=###MACHINENAME###&amp;version=###VERSION###&amp;guid=###GUID###&amp;osname=###OSNAME###&amp;osversion=###OSVERSION###`
+    - `GetUrlConfig` - a url to get config file from, empty for none. Example: `http://192.168.1.2/ipban/config?guid=###GUID###`
+    - `IPBanPro_UrlWebSocket` - a url to connect to an IPBan Pro server via web socket. Allows sending and receiving data and commands via web socket. Ignored for free version. Examples: `ws://localhost:52664/`
