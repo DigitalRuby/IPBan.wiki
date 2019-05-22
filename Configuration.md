@@ -27,7 +27,7 @@ Here are the possible sections that can be defined in the configuration:
     - `MinimumTimeBetweenFailedLoginAttempts` - The minimum time between failed login attempts for an ip address to increment the ban counter, in `DD:HH:MM:SS` format (days, hours, minutes and seconds, 0 padded). This is useful when you have a number of log parsing or event viewer parsing matches but you want to aggregate them over a short time span. The default is 1 second. For example a failed `RDP` login might match several event log filters at once, but you would only want to count it as 1 failed login.
     - `MinimumTimeBetweenSuccessfulLoginAttempts` - same as `MinimumTimeBetweenFailedLoginAttempts` but for successful logins.
     - `FirewallRulePrefix` - the firewall rule prefix. You can come up with your own or leave as the default. It is recommended to suffix this rule prefix with an underscore, i.e. `'IPBan_'`
-    - `Whitelist` - comma separated list of ip addresses or DNS names that are never banned. Put your static ip address in here if you have one, that way you don't accidentally lock yourself out.
+    - `Whitelist` - comma separated list of ip addresses or DNS names that are never banned. Put your static ip address in here if you have one, that way you don't accidentally lock yourself out. Whitelist takes precedence over blacklist.
     - `WhitelistRegex` - regular expression for whitelisting, allows for pattern matching or range of ip addresses.
     - `Blacklist` - comma separated list of ip addreses or DNS names to always ban and never unban.
     - `BlacklistRegex` - regular expression for blacklisting, allows for pattern matching or banning of range of ip addresses.
