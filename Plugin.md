@@ -3,4 +3,6 @@ If you have custom software that you want to log failed or successful logins wit
 
 Simply call `IPBanLoginFailed` or `IPBanLoginSucceeded` from your application.
 
+For other languages, the plugin is super lightweight and should be easy to port, just use the same file name and line format for writing to the log file and you should be good to go.
+
 Most existing software probably has an option to write to a log file, so you should setup that option if possible before writing your own custom logging with the plugin.
