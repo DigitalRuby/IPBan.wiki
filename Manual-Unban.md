@@ -1,0 +1,1 @@
+You can manually unban ip addresses by dropping an unban.txt file in the same folder as the IPBan service. The ip addresses are in plain text, one ip address per line. On the next cycle, IPBan will unban any ip address in the file and then delete the file. Each ip will be removed from the firewall and IPBan database.
