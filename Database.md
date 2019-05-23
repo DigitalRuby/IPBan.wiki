@@ -1,4 +1,4 @@
-IPBan saves ip addresses to a local sqlite database in ipban.sqlite. The database is structured as follows:
+IPBan saves ip addresses to a local sqlite database in the file `ipban.sqlite`. The database is structured as follows:
 
 `Table IPAddresses (IPAddress VARBINARY(16) NOT NULL, IPAddressText VARCHAR(64) NOT NULL, LastFailedLogin BIGINT NOT NULL, FailedLoginCount BIGINT NOT NULL, BanDate BIGINT, State INT NOT NULL)`
 
