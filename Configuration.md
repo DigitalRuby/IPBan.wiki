@@ -36,6 +36,7 @@ Here are the possible sections that can be defined in the configuration:
     - `FailedLoginAttemptsBeforeBanUserNameWhitelist` - if a user name is on the user name whitelist, then the failed login attempts before ban is this value instead of `FailedLoginAttemptsBeforeBan`.
     - `FirewallType` - IPBan Pro only, allows specifying alternative firewalls.
     - `ProcessToRunOnBan` - run an external process when a ban occurs. Separate the process and any arguments with a pipe (|). `###IPADDRESS###` will be replaced with the actual IP which was banned. The pipe is required. Example: `c:\system files\on_ip_banned.exe|###IPADDRESS### -q`
+    - `FirewallRules` - Firewall rules to create to allow or block ip addresses, one per line. Great way to persist firewall rules. Format is rule-name;allow or block;ip list (comma spearated);allowed port list (comma separated);platform regex. The name should be kept to 16 or less chars.
     - `UseDefaultBannedIPAddressHandler` - whether to use the default banned ip address handler for banned ip address sharing. Set to false to turn this off.
     - `ExternalIPAddressUrl` - specify an external url to get the remote ip address of the machine, i.e. https://checkip.amazonaws.com/.
     - `GetUrlUpdate` - a url to get when the service cycle runs, empty for none. Example: `http://192.168.1.2/ipban/update?ip=###IPADDRESS###&amp;remoteIp=###REMOTEIPADDRESS###&amp;name=###MACHINENAME###&amp;version=###VERSION###&amp;guid=###GUID###&amp;osname=###OSNAME###&amp;osversion=###OSVERSION###`
