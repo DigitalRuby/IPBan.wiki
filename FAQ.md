@@ -1,2 +1,2 @@
 **Q:** Why am I seeing additional failed login attempts after a ban?  
-**A:** When a determined hacker is attacking rapidly, additional attacks can sometimes sneak through before the firewall rule has finished updating and will show up on the next cycle as a failed login attempt.
+**A:** When a determined hacker is attacking rapidly, additional attacks might sneak through before the firewall rule has finished updating and will show up on the next cycle as a failed login attempt.
