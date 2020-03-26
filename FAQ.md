@@ -3,3 +3,7 @@
 
 **Q:** How do I format timestamps from the ipban.sqlite database?  
 **A:** `SELECT strftime('%Y-%m-%d-%t', BanDate / 1000, 'unixepoch') FROM IPBan`
+
+**Q:** How do I test my regular expressions in the config file?  
+**A:** You can paste your regular expression into https://regex101.com/ and then you can paste some text from your log files in and see how it matches.
+
