@@ -1,4 +1,4 @@
-**Q:** How do I know if IPBan is working?
+**Q:** How do I know if IPBan is working?  
 **A:** Check the logfile.txt, it will show you all of the failed login attempts, bans, etc.
 
 **Q:** Why am I seeing additional failed login attempts after a ban?  
