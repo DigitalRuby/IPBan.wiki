@@ -21,4 +21,5 @@ To add hMailserver SMTP and IMAP protection, add this block to the config file:
 ```
 
 
-To get this working you must activate SMTP and IMAP logging in the admin interface of hMailserver.
+To get this working you must activate SMTP and IMAP logging in the admin interface of hMailserver. There are hidden options to reduce the logging verbosity via the server's .ini file: [hMailserver official forum](https://www.hmailserver.com/forum/viewtopic.php?t=30900)
+I use `LogLevel=1` (lowest). It still includes the failed logins then.
