@@ -22,5 +22,5 @@ To add hMailserver SMTP and IMAP protection, add this block to the config file:
 
 
 To get this working you must activate SMTP and IMAP logging in the admin interface of hMailserver. There are hidden options to reduce the logging verbosity via the server's .ini file: [hMailserver official forum](https://www.hmailserver.com/forum/viewtopic.php?t=30900)
-Set 
+
 You may want to use `LogLevel=1` (lowest) together with `MaxLogLineLen=250`. It still includes the failed logins and truncates the IMAP log lines to 250 characters per line.
