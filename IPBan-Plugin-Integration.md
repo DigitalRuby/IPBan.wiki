@@ -4,7 +4,7 @@ If you have custom software that you want to log failed or successful logins wit
 
 Simply call `IPBanLoginFailed` or `IPBanLoginSucceeded` from your application.
 
-For Windows, the event viewer will be used. On Linux, /var/log/ipbancustom_{processName}.log will be used.
+For Windows, the event viewer will be used. On Linux, `/var/log/ipbancustom_{processName}.log` will be used.
 
 <h2>Other Integrations</h2>
 For other programming languages besides C#, the plugin is super lightweight and should be easy to port, just use the same file name and line format for writing to the log file and you should be good to go.
