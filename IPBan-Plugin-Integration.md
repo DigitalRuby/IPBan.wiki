@@ -6,10 +6,10 @@ For other programming languages besides C#, the plugin is super lightweight and 
 
 Most existing software probably has an option to write to a log file, so you should setup that option if possible before writing your own custom logging with the plugin.
 
-Failed logins should use this format:
+Failed logins should use this format:  
 `2020-01-01T01:01:01Z, ipban failed login, ip address: 10.10.10.10, source: ApplicationName, user: FailedUserName[newline]`
 
-Successful logins should use this format:
+Successful logins should use this format:  
 `2020-01-01T01:01:01Z, ipban success login, ip address: 10.10.10.10, source: ApplicationName, user: SuccessUserName[newline]`
 
 [newline] is simply a \r\n (carriage return, line feed).
