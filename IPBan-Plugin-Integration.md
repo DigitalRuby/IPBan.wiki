@@ -22,7 +22,9 @@ The newline in the example is simply a \r\n (carriage return, line feed without 
 
 If you don't have the timestamp, source or user name you can leave them as empty strings.
 
+```
 For Windows, the path to put your custom log files is C:/IPBanCustomLogs/*.log  
 For Linux, the path to put your custom log files in is /var/log/ipbancustom*.log
+```
 
 You can name the file whatever you want and make as many as you want as long as they are in the correct folder and have a .log extension.
