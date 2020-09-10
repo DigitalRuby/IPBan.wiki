@@ -5,3 +5,18 @@ Simply call `IPBanLoginFailed` or `IPBanLoginSucceeded` from your application.
 For other programming languages besides C#, the plugin is super lightweight and should be easy to port, just use the same file name and line format for writing to the log file and you should be good to go.
 
 Most existing software probably has an option to write to a log file, so you should setup that option if possible before writing your own custom logging with the plugin.
+
+Failed logins should use this format:
+`2020-01-01T01:01:01Z, ipban failed login, ip address: 10.10.10.10, source: ApplicationName, user: FailedUserName[newline]`
+
+Successful logins should use this format:
+`2020-01-01T01:01:01Z, ipban success login, ip address: 10.10.10.10, source: ApplicationName, user: SuccessUserName[newline]`
+
+[newline] is simply a \r\n (carriage return, line feed).
+
+If you don't have the timestamp, source or user name you can leave them as empty strings.
+
+For Windows, the path to put your custom log files is C:/IPBanCustomLogs/*.log
+For Linux, the path to put your custom log files in is /var/log/ipbancustom*.log
+
+You can name the file whatever you want and make as many as you want as long as they are in the correct folder and have a .log extension.
