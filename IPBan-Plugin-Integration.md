@@ -8,13 +8,15 @@ Most existing software probably has an option to write to a log file, so you sho
 
 Failed logins should use this format:  
 ```
-2020-01-01T01:01:01Z, ipban failed login, ip address: 10.10.10.10, source: ApplicationName, user: FailedUserName[newline]
+2020-01-01T01:01:01Z, ipban failed login, ip address: 10.10.10.10, source: RDP, user: FailedUserName[newline]
 ```
 
 Successful logins should use this format:  
 ```
-2020-01-01T01:01:01Z, ipban success login, ip address: 10.10.10.10, source: ApplicationName, user: SuccessUserName[newline]
+2020-01-01T01:01:01Z, ipban success login, ip address: 10.10.10.10, source: RDP, user: SuccessUserName[newline]
 ```
+
+The source can be RDP, SSH, SMTP, or whatever source makes sense for the type of log.
 
 [newline] is simply a \r\n (carriage return, line feed).
 
