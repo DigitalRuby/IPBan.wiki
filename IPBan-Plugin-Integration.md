@@ -1,15 +1,21 @@
+<h2>C# Integration</h2>
 If you have custom software that you want to log failed or successful logins with, you can use https://github.com/DigitalRuby/IPBan/blob/master/IPBanCore/IPBanPlugin.cs. This plugin makes it easy to write a failed or successful login with custom software. For example, https://github.com/DigitalRuby/MailDemon uses the plugin to log failed and successful `SMTP` and `HTTPS` attempts that IPBan can then pickup and deal with.
 
 Simply call `IPBanLoginFailed` or `IPBanLoginSucceeded` from your application.
 
+<h2>Other Integrations</h2>
 For other programming languages besides C#, the plugin is super lightweight and should be easy to port, just use the same file name and line format for writing to the log file and you should be good to go.
 
 <h2>Log file format</h2>
-Failed logins:  
+
+Failed logins:
+
 ```
 2020-01-01T01:01:01Z, ipban failed login, ip address: 10.10.10.10, source: RDP, user: FailedUserName[newline]
 ```
-Successful logins:  
+
+Successful logins:
+
 ```
 2020-01-01T01:01:01Z, ipban success login, ip address: 10.10.10.10, source: RDP, user: SuccessUserName[newline]
 ```
