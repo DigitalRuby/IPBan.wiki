@@ -4,8 +4,6 @@ Simply call `IPBanLoginFailed` or `IPBanLoginSucceeded` from your application.
 
 For other programming languages besides C#, the plugin is super lightweight and should be easy to port, just use the same file name and line format for writing to the log file and you should be good to go.
 
-Most existing software probably has an option to write to a log file, so you should setup that option if possible before writing your own custom logging with the plugin.
-
 Failed logins should use this format:  
 ```
 2020-01-01T01:01:01Z, ipban failed login, ip address: 10.10.10.10, source: RDP, user: FailedUserName[newline]
