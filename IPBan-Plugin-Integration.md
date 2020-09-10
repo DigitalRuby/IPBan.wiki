@@ -20,11 +20,11 @@ Successful logins:
 2020-01-01T01:01:01Z, ipban success login, ip address: 10.10.10.10, source: RDP, user: SuccessUserName[newline]
 ```
 
-The source can be RDP, SSH, SMTP, or whatever source makes sense for the type of log.
-
-The newline in the example is simply a \r\n (carriage return, line feed without the brackets).
-
-If you don't have the timestamp, source or user name you can leave them as empty strings.
+- The timestamp at the beginning is an ISO-8601 standard date string.
+- The ip address is required.
+- The source can be RDP, SSH, SMTP, or whatever source makes sense for the type of log.
+- The newline in the example is simply a \r\n (carriage return, line feed without the brackets).
+- If you don't have the timestamp, source or user name you can leave them as empty strings.
 
 <h2>Log file location and naming convention</h2>
 
