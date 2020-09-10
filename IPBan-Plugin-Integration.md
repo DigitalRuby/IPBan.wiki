@@ -18,7 +18,7 @@ Successful logins should use this format:
 
 The source can be RDP, SSH, SMTP, or whatever source makes sense for the type of log.
 
-[newline] is simply a \r\n (carriage return, line feed).
+The newline in the example is simply a \r\n (carriage return, line feed without the brackets).
 
 If you don't have the timestamp, source or user name you can leave them as empty strings.
 
