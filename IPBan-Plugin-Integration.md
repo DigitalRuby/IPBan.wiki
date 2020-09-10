@@ -2,7 +2,7 @@ If you have custom software that you want to log failed or successful logins wit
 
 Simply call `IPBanLoginFailed` or `IPBanLoginSucceeded` from your application.
 
-For other programming languages besides C#, the plugin is super lightweight and should be easy to port, just use the same file name and line format for writing to the log file and you should be good to go.
+For other programming languages besides C#, the plugin is super lightweight and should be easy to port, just use the same file name and line format for writing to the log file and you should be good to go. Here are some integration guidelines:
 
 Failed logins should use this format:  
 ```
