@@ -2,14 +2,14 @@ If you have custom software that you want to log failed or successful logins wit
 
 Simply call `IPBanLoginFailed` or `IPBanLoginSucceeded` from your application.
 
-For other programming languages besides C#, the plugin is super lightweight and should be easy to port, just use the same file name and line format for writing to the log file and you should be good to go. Here are some integration guidelines:
+For other programming languages besides C#, the plugin is super lightweight and should be easy to port, just use the same file name and line format for writing to the log file and you should be good to go.
 
-Failed logins should use this format:  
+<h2>Log file format</h2>
+Failed logins:  
 ```
 2020-01-01T01:01:01Z, ipban failed login, ip address: 10.10.10.10, source: RDP, user: FailedUserName[newline]
 ```
-
-Successful logins should use this format:  
+Successful logins:  
 ```
 2020-01-01T01:01:01Z, ipban success login, ip address: 10.10.10.10, source: RDP, user: SuccessUserName[newline]
 ```
@@ -19,6 +19,8 @@ The source can be RDP, SSH, SMTP, or whatever source makes sense for the type of
 The newline in the example is simply a \r\n (carriage return, line feed without the brackets).
 
 If you don't have the timestamp, source or user name you can leave them as empty strings.
+
+<h2>Log file location and naming convention</h2>
 
 ```
 For Windows, the path to put your custom log files is C:/IPBanCustomLogs/*.log  
