@@ -1,5 +1,5 @@
 <ul>
-<li><a href=''>Home</a></li>
+<li><a href='.'>Home</a></li>
 <li><a href='Configuration'>Configuration</a></li>
 <li><a href='Custom+Log+Files'>Custom Log Files</a></li>
 <li><a href='Database'>Database</a></li>
