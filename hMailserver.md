@@ -1,4 +1,4 @@
-hMailServer is a free and open source mail server, <a href='https://www.hmailserver.com/'>hMailServer Website</a>
+<a href='https://www.hmailserver.com/'>hMailServer</a> is a free and open source mail server.
 
 To add hMailserver SMTP and IMAP protection, add this block to the config file:
 
