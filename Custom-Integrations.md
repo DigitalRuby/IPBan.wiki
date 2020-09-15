@@ -1,4 +1,4 @@
-<p>The following are a list of integrations not included in the default IPBan configuration but can be added using the following guides:</p>
+<p>The following are a list of integration guides for logs that are not included in the default IPBan configuration:</p>
 <ul>
 <li><a href='hMailServer'>hMailServer</a></li>
 </ul>
