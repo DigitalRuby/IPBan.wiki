@@ -1,4 +1,4 @@
-IPBan allows parsing any text log file that uses newlines. Please see the <a href='Custom+Log+Files'>Custom Log File Guide</a>.
+IPBan allows a well known log file location and format for custom software to send failed and successful logins to IPBan. Please see the <a href='Custom+Log+Files'>Custom Integration Guide</a>.
 
 <p>The following are a list of integration guides for logs that are not included in the default IPBan configuration:</p>
 <ul>
