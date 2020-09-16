@@ -30,3 +30,5 @@ Domlog:
 
 xxx.xxx.xxx.xxx your.domain.com "Karl Killer" [15/Sep/2020:14:28:30 +0000] "GET /log.nsf HTTP/1.1" 401 184 "" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/80.0" 0 "" "C:/Program Files/IBM/Domino/data/log.nsf"
 ```
+
+Thanks to `Uwe Sartorius` for the domino integration guide!
