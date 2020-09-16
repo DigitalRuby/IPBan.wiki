@@ -23,6 +23,7 @@ Successful logins:
 2020-01-01T01:01:01Z, ipban success login, ip address: 10.10.10.10, source: RDP, user: SuccessUserName[newline]
 ```
 
+- Spacing is important, each comma and colon should have a space after it.
 - The timestamp at the beginning is an ISO-8601 standard date string.
 - The ip address is required.
 - The source can be RDP, SSH, SMTP, or whatever source makes sense for the type of log.
