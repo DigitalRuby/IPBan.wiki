@@ -27,7 +27,8 @@ Successful logins:
 - The ip address is required.
 - The source can be RDP, SSH, SMTP, or whatever source makes sense for the type of log.
 - The newline in the example is simply a \r\n (carriage return, line feed without the brackets).
-- If you don't have the timestamp, source or user name you can leave them as empty strings.
+- If you don't have the timestamp, you can leave it and the comman off entirely.
+- If you don't have the source or user, you can leave the values blank, but you still need to provide the `source` or `user` prefix.
 
 <h2>Log file location and naming convention</h2>
 
