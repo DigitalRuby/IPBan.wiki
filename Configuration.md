@@ -1,4 +1,8 @@
-The IPBan config file uses XML. The config file is located at https://github.com/DigitalRuby/IPBan/blob/master/IPBanCore/ipban.config. A complete overview of the configuration file follows.
+The IPBan config file uses XML. The config file is located at https://github.com/DigitalRuby/IPBan/blob/master/IPBanCore/ipban.config.
+
+For a built in GUI and mass administration of many clients, please visit https://ipban.com and use IPBan Pro.
+
+A complete overview of the configuration file follows.
 
 Here are the possible sections that can be defined in the configuration:
 
