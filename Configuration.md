@@ -58,7 +58,7 @@ Here are the possible sections that can be defined in the configuration:
       Can run multiple processes by delimiting each with a newline  
     - `ProcessToRunOnUnban` - Run an external process when an unban occurs. Separate the process and any arguments with a pipe (|). The pipe is required even if arguments is empty.  
       Example: c:\files\on_ip_unbanned.exe|###IPADDRESS### -q  
-      ###IPADDRESS### will be replaced with the actual IP which was unbanned.
+      ###IPADDRESS### will be replaced with the actual IP which was unbanned.  
       Can run multiple processes by delimiting each with a newline  
     - `FirewallRules` - Firewall rules to create to allow or block ip addresses, one per line. Great way to persist firewall rules. Format is rule-name;allow or block;ip list (comma spearated);allowed port list (comma separated);platform regex. The name should be kept to 16 or less chars.
     - `UseDefaultBannedIPAddressHandler` - whether to use the default banned ip address handler for banned ip address sharing. Set to false to turn this off.
