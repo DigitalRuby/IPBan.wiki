@@ -47,8 +47,19 @@ Here are the possible sections that can be defined in the configuration:
     - `UserNameWhitelist` - Comma separated list of user names that are allowed. UserNameWhiteListMinimumEditDistance is checked for user names not in the list to determine whether a failed user name should be banned. Case is ignored. Empty user names are always allowed. *** IMPORTANT *** This can represent an attack vector by a hacker. If they know you are using IPBan and they don't get locked out right away, they might know they are somewhat close to the right user name. Make sure your passwords are complex enough and this shouldn't be a problem.
     - `UserNameWhiteListMinimumEditDistance` - if the edit distance (levenshtein distance) of a failed user name is greater than this distance away, the user name is immediately banned. Set to 0 to ban all failed user names if UserNameWhitelist has entries. Case is ignored. Empty user names are always allowed. Ignored if `UserNameWhitelist` is empty.
     - `FailedLoginAttemptsBeforeBanUserNameWhitelist` - if a user name is on the user name whitelist, then the failed login attempts before ban is this value instead of `FailedLoginAttemptsBeforeBan`.
-    - `ProcessToRunOnBan` - run an external process when a ban occurs. Separate the process and any arguments with a pipe (|). `###IPADDRESS###` will be replaced with the actual IP which was banned. The pipe is required. Example: `c:\system\files\on_ip_banned.exe|###IPADDRESS### ###USERNAME### ###SOURCE### -q`
-    - `ProcessToRunOnUnban` - run an external process when a ban is removed. Separate the process and any arguments with a pipe (|). `###IPADDRESS###` will be replaced with the actual IP which was unbanned. The pipe is required. Example: `c:\system\files\on_ip_unbanned.exe|###IPADDRESS### ###USERNAME### ###SOURCE### -q`
+    - `ProcessToRunOnBan` - Run an external process when a ban occurs. Separate the process and any arguments with a pipe (|). The pipe is required even if arguments are empty.  
+      Example: c:\files\on_ip_banned.exe|###IPADDRESS### -q  
+	  ###IPADDRESS### will be replaced with the actual IP which was banned.  
+	  ###USERNAME### will be replaced with the username if known.  
+	  ###SOURCE### will be replaced with the source if known.  
+	  ###APP### will be replaced with the app name and version.  
+	  ###COUNT### will be replaced with the number of events.  
+	  ###LOG### will be replaced with matching log text that triggered the event, if known.  
+      Can run multiple processes by delimiting each with a newline  
+    - `ProcessToRunOnUnban` - Run an external process when an unban occurs. Separate the process and any arguments with a pipe (|). The pipe is required even if arguments is empty.  
+      Example: c:\files\on_ip_unbanned.exe|###IPADDRESS### -q  
+      ###IPADDRESS### will be replaced with the actual IP which was unbanned.
+      Can run multiple processes by delimiting each with a newline  
     - `FirewallRules` - Firewall rules to create to allow or block ip addresses, one per line. Great way to persist firewall rules. Format is rule-name;allow or block;ip list (comma spearated);allowed port list (comma separated);platform regex. The name should be kept to 16 or less chars.
     - `UseDefaultBannedIPAddressHandler` - whether to use the default banned ip address handler for banned ip address sharing. Set to false to turn this off.
     - `FirewallUriRules` - External firewall uri rules to block, format is (one per line): `[RulePrefix],[Interval in DD:HH:MM:SS],[URI][Newline]`
