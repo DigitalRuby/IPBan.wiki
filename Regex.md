@@ -13,5 +13,10 @@ Optional groups:
 
 Note that the source is usually included in the log file or event viewer entry in the config, so using source or source with underscore is only needed if multiple sources are being parsed from a single log file.
 
-Please use https://regex101.com/ for testing out your regular expressions.  
+Please use https://regex101.com/ for testing out your regular expressions:
+- Paste in your regex
+- Paste in your log file snippet
+- Make sure to select .NET/C# on the left hand side
+- Change "gm" to "gmi" on the regex bar (global, multi-line, case insensitive)
+
 More regex tutorials/info: https://www.regular-expressions.info/
