@@ -60,7 +60,17 @@ Here are the possible sections that can be defined in the configuration:
       Example: c:\files\on_ip_unbanned.exe|###IPADDRESS### -q  
       ###IPADDRESS### will be replaced with the actual IP which was unbanned.  
       Can run multiple processes by delimiting each with a newline  
-    - `FirewallRules` - Firewall rules to create to allow or block ip addresses, one per line. Great way to persist firewall rules. Format is rule-name;allow or block;ip list (comma spearated);allowed port list (comma separated);platform regex. The name should be kept to 16 or less chars.
+    - `FirewallRules` - Firewall rules to create to allow or block ip addresses, one per line. Great way to persist firewall rules. Format is `rule-name;allow or block;ip list (comma spearated);allowed port list (comma separated);platform regex`.  
+      The name should be kept to 16 or less chars.  
+      See https://www.mediawiki.org/wiki/Help:Range_blocks and https://www.mediawiki.org/wiki/Help:Range_blocks/IPv6  
+      Negative look ahead regex: https://stackoverflow.com/questions/23724661/regex-to-negate-the-whole-word  
+      Put your allow rules first, then your block rules, for Linux iptables this is important, on Windows order does not matter, block rules have   precedence  
+      On Windows firewall, all traffic is blocked by default, so only allow rules are needed, order does not matter  
+      On Linux iptables, all traffic is allowed by default, so allow rules are still needed but should go before any block rules  
+      On Linux, ipset has a bug where cidr mask /0 is not allowed, so you must split half and half of the ipv4 and ipv6 range  
+      Example that allows Reddis from certain ip, and blocks everything except ssh, rdp, http/https:  
+        ReddisAllowIP;allow;10.0.0.1,10.0.0.2,192.168.1.168/24;6379;.  
+        WebOnly;block;0.0.0.0/1,128.0.0.0/1,::/1,8000::/1;22,80,443,3389;^(?:(?!Windows).)+$  
     - `UseDefaultBannedIPAddressHandler` - whether to use the default banned ip address handler for banned ip address sharing. Set to false to turn this off.
     - `FirewallUriRules` - External firewall uri rules to block, format is (one per line): `[RulePrefix],[Interval in DD:HH:MM:SS],[URI][Newline]`
     - `ExternalIPAddressUrl` - specify an external url to get the remote ip address of the machine, i.e. https://checkip.amazonaws.com/.
