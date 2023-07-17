@@ -5,7 +5,7 @@ Here is the log entry and format for Linux:
 ```
 Custom log entries, Linux
 For custom logs, write this type of line and ipban will add a failed login:
-ipban failed login: 10.10.10.10, source: ApplicationName, user: FailedUserName
+2020-01-01T01:01:01Z, ipban failed login: 10.10.10.10, source: ApplicationName, user: FailedUserName
 
 <LogFile>
 
