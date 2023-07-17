@@ -1,4 +1,6 @@
-You can log to a known custom log format from any system to initiate failed login attempts which will be processed by ipban. Here is the log entry and format for Linux:
+You can log to a known custom log format from any system to initiate failed login attempts which will be processed by ipban.
+
+Here is the log entry and format for Linux:
 
 ```
 Custom log entries, Linux
