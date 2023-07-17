@@ -1,10 +1,10 @@
 You can log to a known custom log format from any system to initiate failed login attempts which will be processed by ipban. Here is the log entry and format for Linux:
 
-<!--
-	Custom log entries, Linux
-	For custom logs, write this type of line and ipban will add a failed login:
-	ipban failed login: 10.10.10.10, source: ApplicationName, user: FailedUserName
--->
+```
+Custom log entries, Linux
+For custom logs, write this type of line and ipban will add a failed login:
+ipban failed login: 10.10.10.10, source: ApplicationName, user: FailedUserName
+
 <LogFile>
 
 	<Source>IPBanCustom</Source>
@@ -25,14 +25,14 @@ You can log to a known custom log format from any system to initiate failed logi
 	<FailedLoginThreshold>0</FailedLoginThreshold>
 
 </LogFile>
+```
 
 The entry for Windows:
+```
+Custom log entries, Windows
+Write log files to C:/IPBanCustomLogs/*.log and write this type of line to the log and ipban will add a failed login:
+2020-01-01T01:01:01Z, ipban failed login, ip address: 10.10.10.10, source: ApplicationName, user: FailedUserName
 
-<!--
-	Custom log entries, Windows
-	Write log files to C:/IPBanCustomLogs/*.log and write this type of line to the log and ipban will add a failed login:
-	2020-01-01T01:01:01Z, ipban failed login, ip address: 10.10.10.10, source: ApplicationName, user: FailedUserName
--->
 <LogFile>
 
 	<Source>IPBanCustom</Source>
@@ -54,3 +54,4 @@ The entry for Windows:
 	<FailedLoginThreshold>0</FailedLoginThreshold>
 
 </LogFile>
+```
