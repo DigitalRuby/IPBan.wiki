@@ -27,7 +27,7 @@ ipban failed login: 10.10.10.10, source: ApplicationName, user: FailedUserName
 </LogFile>
 ```
 
-The entry for Windows:
+The entry for Windows...
 ```
 Custom log entries, Windows
 Write log files to C:/IPBanCustomLogs/*.log and write this type of line to the log and ipban will add a failed login:
