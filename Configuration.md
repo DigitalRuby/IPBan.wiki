@@ -60,7 +60,7 @@ Here are the possible sections that can be defined in the configuration:
       Example: c:\files\on_ip_unbanned.exe|###IPADDRESS### -q  
       ###IPADDRESS### will be replaced with the actual IP which was unbanned.  
       Can run multiple processes by delimiting each with a newline  
-    - `FirewallRules` - Firewall rules to create to allow or block ip addresses, one per line. Great way to persist firewall rules. Format is `rule-name;allow or block;ip list (comma spearated);allowed port list (comma separated);platform regex`.  
+    - `FirewallRules` - Firewall rules to create to allow or block ip addresses, one per line. Great way to persist firewall rules. Format is `rule-name;allow or block;ip list (comma separated);allowed port list (comma separated);platform regex`.  
       The name should be kept to 16 or less chars.  
       See https://www.mediawiki.org/wiki/Help:Range_blocks and https://www.mediawiki.org/wiki/Help:Range_blocks/IPv6  
       Negative look ahead regex: https://stackoverflow.com/questions/23724661/regex-to-negate-the-whole-word  
