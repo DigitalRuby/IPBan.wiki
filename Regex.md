@@ -7,6 +7,8 @@ The following groups must exist in the regex:
 Optional groups:
 - `username` - the username that was attacked
 - `username_base64` - base64 encoded username, will be decoded
+- `timestamp` - the date/time of the attack. Local time is assumed unless the date/time has timezone info in it
+- `timestamp_utc` - the date/time of the attack. UTC is assumed unless the date/time has timezone info in it
 - `source` - the source of the attack, i.e. SMTP, SSH, RDP, etc.
 - `source_[name]` - source with underscore and then the name of the source, if this group matches that source will be used if no other source is found
 - `log` - the relevant part of the log that triggered ipban, i.e. `failed password`
