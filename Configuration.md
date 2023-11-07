@@ -61,6 +61,8 @@ Here are the possible sections that can be defined in the configuration:
       ###IPADDRESS### will be replaced with the actual IP which was unbanned.  
       Can run multiple processes by delimiting each with a newline  
     - `FirewallRules` - Firewall rules to create to allow or block ip addresses, one per line. Great way to persist firewall rules. Format is `rule-name;allow or block;ip list (comma separated);allowed port list (comma separated);platform regex`.  
+      For allow rules, port list is allowed ports, so if you wanted to allow port 3389, just enter 3389.  
+      For block rules, port list is ignored ports, so if you wanted to block port 3389, you'd enter 0-3388,3390-65535.  
       The name should be kept to 16 or less chars.  
       See https://www.mediawiki.org/wiki/Help:Range_blocks and https://www.mediawiki.org/wiki/Help:Range_blocks/IPv6  
       Negative look ahead regex: https://stackoverflow.com/questions/23724661/regex-to-negate-the-whole-word  
