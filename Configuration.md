@@ -55,8 +55,8 @@ Here are the possible sections that can be defined in the configuration:
 	  ###APP### will be replaced with the app name and version.  
 	  ###COUNT### will be replaced with the number of events.  
 	  ###LOG### will be replaced with matching log text that triggered the event, if known.  
-          ###OSNAME### will be replace with the operating system name (Windows, Linux, etc.)  
-          ###OSVERSION### will be replaced with the operating system version.
+          ###OSNAME### will be replace with the operating system name (Windows, Linux, etc.) -- IPBan 4.0.0 or newer.  
+          ###OSVERSION### will be replaced with the operating system version -- IPBan 4.0.0 or newer.  
       Can run multiple processes by delimiting each with a newline  
     - `ProcessToRunOnUnban` - Run an external process when an unban occurs. Separate the process and any arguments with a pipe (|). The pipe is required even if arguments is empty.  
       Example: c:\files\on_ip_unbanned.exe|###IPADDRESS### -q  
